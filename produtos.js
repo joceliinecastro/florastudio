@@ -12,7 +12,7 @@ const LOJA = {
   redes: {
     tiktok: "https://www.tiktok.com/@floriinhaas",
     youtube: "https://www.youtube.com/@Floriinhaas",
-    instagram: "",
+    instagram: "https://www.instagram.com/joceliinecastro/",
     whatsapp: "",   // ex.: "https://wa.me/5568999999999"
     email: ""       // ex.: "contato@florastudio.com"
   }
