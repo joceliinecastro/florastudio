@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flora Studio — Estampas, Overlays e Designs</title>
+  <meta name="description" content="Loja de design Flora Studio: estampas para camisetas, overlays para lives e designs variados.">
+  <link rel="icon" href="imagens/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <header class="topo">
+    <div class="container topo-inner">
+      <a href="#inicio" class="logo">
+        <span class="logo-flor" aria-hidden="true">✿</span>
+        <span id="nome-loja">Flora Studio</span>
+      </a>
+      <button class="menu-botao" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav class="menu" aria-label="Menu principal">
+        <a href="#estampas">Estampas</a>
+        <a href="#overlays">Overlays</a>
+        <a href="#aleatorios">Designs Aleatórios</a>
+        <a href="#contato" class="menu-destaque">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- APRESENTAÇÃO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-texto">
+          <p class="selo">Loja de design ✿</p>
+          <h1>Designs fofos e prontos para <span class="rosa">vestir</span>, <span class="verde">transmitir</span> e <span class="rosa">criar</span>.</h1>
+          <p class="hero-slogan" id="slogan"></p>
+          <div class="hero-botoes">
+            <a href="#estampas" class="botao botao-rosa">Ver estampas</a>
+            <a href="#overlays" class="botao botao-verde">Ver overlays</a>
+          </div>
+        </div>
+        <div class="hero-cards" aria-hidden="true">
+          <a href="#estampas" class="mini-card mc-rosa"><span>👕</span>Estampas</a>
+          <a href="#overlays" class="mini-card mc-verde"><span>🎮</span>Overlays</a>
+          <a href="#aleatorios" class="mini-card mc-creme"><span>🎨</span>Designs</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUSCA -->
+    <div class="container busca-wrap">
+      <label for="busca" class="sr-only">Buscar produto</label>
+      <input id="busca" type="search" placeholder="🔍  Procurar produto… (ex.: natal, gato, overlay)">
+      <p id="busca-vazia" class="aviso" hidden>Nenhum produto encontrado. Tente outra palavra.</p>
+    </div>
+
+    <!-- DESTAQUES -->
+    <section id="destaques" class="secao">
+      <div class="container">
+        <div class="secao-titulo">
+          <h2>⭐ Destaques</h2>
+          <p>Os queridinhos da loja.</p>
+        </div>
+        <div class="grade" data-lista="destaques"></div>
+      </div>
+    </section>
+
+    <!-- ESTAMPAS -->
+    <section id="estampas" class="secao secao-rosa">
+      <div class="container">
+        <div class="secao-titulo">
+          <h2>👕 Estampas</h2>
+          <p>Packs de estampas para camisetas, ecobags, canecas e muito mais.</p>
+        </div>
+        <div class="grade" data-lista="estampas"></div>
+      </div>
+    </section>
+
+    <!-- OVERLAYS -->
+    <section id="overlays" class="secao secao-verde">
+      <div class="container">
+        <div class="secao-titulo">
+          <h2>🎮 Overlays</h2>
+          <p>Molduras, telas e alertas para deixar sua live com a sua cara.</p>
+        </div>
+        <div class="grade" data-lista="overlays"></div>
+      </div>
+    </section>
+
+    <!-- ALEATÓRIOS -->
+    <section id="aleatorios" class="secao">
+      <div class="container">
+        <div class="secao-titulo">
+          <h2>🎨 Designs Aleatórios</h2>
+          <p>Wallpapers, adesivos, artes para posts e outras criações.</p>
+        </div>
+        <div class="grade" data-lista="aleatorios"></div>
+      </div>
+    </section>
+
+    <!-- COMO COMPRAR -->
+    <section class="secao secao-rosa">
+      <div class="container">
+        <div class="secao-titulo">
+          <h2>🛍️ Como comprar</h2>
+        </div>
+        <ol class="passos">
+          <li><strong>Escolha</strong> o produto que você gostou.</li>
+          <li><strong>Clique em “Comprar”</strong> e finalize o pagamento.</li>
+          <li><strong>Receba</strong> os arquivos e use à vontade!</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="secao contato">
+      <div class="container">
+        <div class="secao-titulo">
+          <h2>💌 Fale com a gente</h2>
+          <p>Dúvidas, pedidos personalizados ou parcerias? Chama a gente!</p>
+        </div>
+        <div class="redes" id="redes"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>✿ <span id="rodape-nome">Flora Studio</span> — feito com carinho. © <span id="ano"></span></p>
+    </div>
+  </footer>
+
+  <!-- JANELA DO PRODUTO -->
+  <dialog id="janela" aria-labelledby="janela-nome">
+    <button class="janela-fechar" aria-label="Fechar">✕</button>
+    <img id="janela-img" src="" alt="">
+    <div class="janela-info">
+      <span id="janela-cat" class="etiqueta"></span>
+      <h3 id="janela-nome"></h3>
+      <p id="janela-desc"></p>
+      <p id="janela-preco" class="preco"></p>
+      <a id="janela-comprar" class="botao botao-rosa" target="_blank" rel="noopener">Comprar</a>
+    </div>
+  </dialog>
+
+  <script src="produtos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
