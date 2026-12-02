@@ -10,8 +10,8 @@ const LOJA = {
 
   // Links das redes. Deixe "" (vazio) para esconder um botão.
   redes: {
-    tiktok: "https://www.tiktok.com/@floriinhaas",
-    youtube: "https://www.youtube.com/@Floriinhaas",
+    tiktok: "",
+    youtube: "",
     instagram: "https://www.instagram.com/joceliinecastro/",
     whatsapp: "",   // ex.: "https://wa.me/5568999999999"
     email: ""       // ex.: "contato@florastudio.com"
