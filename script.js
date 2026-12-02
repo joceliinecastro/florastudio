@@ -25,7 +25,7 @@
 
   function criarCard(p) {
     const imgBtn = el("button", { class: "card-img", type: "button", "aria-label": "Ver detalhes de " + p.nome }, [
-      el("img", { src: p.imagem || "imagens/exemplo-aleatorio.svg", alt: p.nome, loading: "lazy" }),
+      el("img", { src: p.imagem || "imagens/design-avulso.svg", alt: p.nome, loading: "lazy" }),
       p.novo ? el("span", { class: "etiqueta-novo", texto: "Novo" }) : null
     ]);
     imgBtn.addEventListener("click", () => abrirJanela(p));

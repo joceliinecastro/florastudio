@@ -37,7 +37,7 @@ const PRODUTOS = [
     nome: "Pack Minimalista — 50 estampas",
     descricao: "50 estampas minimalistas em preto e branco, prontas para camisetas, ecobags e canecas.",
     preco: "",
-    imagem: "imagens/exemplo-estampa.svg",
+    imagem: "imagens/pack-minimalista.svg",
     link: "",
     destaque: true,
     novo: false
@@ -47,7 +47,7 @@ const PRODUTOS = [
     nome: "Coleção Streetwear — 10 estampas",
     descricao: "10 estampas no estilo streetwear em preto, branco e vermelho.",
     preco: "",
-    imagem: "imagens/exemplo-estampa.svg",
+    imagem: "imagens/colecao-streetwear.svg",
     link: "",
     destaque: false,
     novo: false
@@ -57,7 +57,7 @@ const PRODUTOS = [
     nome: "Gatinhos Pretos de Natal",
     descricao: "Pack de estampas de gatos pretos com itens natalinos.",
     preco: "",
-    imagem: "imagens/exemplo-estampa.svg",
+    imagem: "imagens/gatinhos-pretos-natal.svg",
     link: "",
     destaque: true,
     novo: true
@@ -67,7 +67,7 @@ const PRODUTOS = [
     nome: "Gatinhos Laranjas de Natal",
     descricao: "Pack de estampas de gatos laranjas em poses natalinas.",
     preco: "",
-    imagem: "imagens/exemplo-estampa.svg",
+    imagem: "imagens/gatinhos-laranjas-natal.svg",
     link: "",
     destaque: false,
     novo: true
@@ -77,7 +77,7 @@ const PRODUTOS = [
     nome: "Natal Minimalista — 6 estampas",
     descricao: "Árvore, bengala de doce, boneco de neve, rena, meia e estrela em preto e vermelho.",
     preco: "",
-    imagem: "imagens/exemplo-estampa.svg",
+    imagem: "imagens/natal-minimalista.svg",
     link: "",
     destaque: false,
     novo: true
@@ -86,20 +86,20 @@ const PRODUTOS = [
   // ---------- OVERLAYS ----------
   {
     categoria: "overlays",
-    nome: "Overlay para live (exemplo)",
-    descricao: "Troque por um overlay seu: moldura de câmera, telas de início, pausa e fim.",
+    nome: "Overlay para Live",
+    descricao: "Moldura de câmera e telas de início, pausa e fim em rosa e verde.",
     preco: "",
-    imagem: "imagens/exemplo-overlay.svg",
+    imagem: "imagens/overlay-live.svg",
     link: "",
     destaque: true,
     novo: false
   },
   {
     categoria: "overlays",
-    nome: "Pack de alertas (exemplo)",
-    descricao: "Troque por um pack seu: alertas de seguidor, inscrito e presentes.",
+    nome: "Pack de Alertas",
+    descricao: "Alertas de novo seguidor, novo inscrito e presentes recebidos.",
     preco: "",
-    imagem: "imagens/exemplo-overlay.svg",
+    imagem: "imagens/pack-alertas.svg",
     link: "",
     destaque: false,
     novo: false
@@ -108,10 +108,10 @@ const PRODUTOS = [
   // ---------- DESIGNS ALEATÓRIOS ----------
   {
     categoria: "aleatorios",
-    nome: "Design avulso (exemplo)",
-    descricao: "Wallpapers, adesivos, ícones, artes para posts… tudo o que não for estampa nem overlay.",
+    nome: "Designs Avulsos",
+    descricao: "Wallpapers, adesivos e artes para posts.",
     preco: "",
-    imagem: "imagens/exemplo-aleatorio.svg",
+    imagem: "imagens/design-avulso.svg",
     link: "",
     destaque: false,
     novo: false
